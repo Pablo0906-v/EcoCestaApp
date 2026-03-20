@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="#F8FBF8">
+
+    <TextView
+        android:id="@+id/tvTituloHome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¿Cómo quieres añadir productos?"
+        android:textColor="#1B4332"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="40dp"
+        android:textAlignment="center"/> <Button
+    android:id="@+id/btnEscanear"
+    android:layout_width="match_parent"
+    android:layout_height="70dp"
+    android:text="📷 ESCANEAR TICKET"
+    android:layout_marginBottom="15dp"
+    android:backgroundTint="#1B4332"
+    android:textColor="#FFFFFF"/>
+
+    <Button
+        android:id="@+id/btnManual"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="✍️ ENTRADA MANUAL"
+        android:backgroundTint="#666666"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
